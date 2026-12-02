@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>跟著阿昌去旅行</title>
+
+  <!-- iOS / Android 主畫面圖示與全螢幕 App 設定 -->
+  <link rel="apple-touch-icon" sizes="180x180" href="./icon.png">
+  <link rel="icon" type="image/png" href="./icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="跟著阿昌去旅行">
+  <meta name="theme-color" content="#3b4d3b">
+
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 100%;
+      height: 100%;
+      background: #f6efe2;
+      overflow: hidden;
+    }
+    iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <!-- 請將下方 src 替換成你 GAS 部署的 /exec 正式網址 -->
+  <iframe
+    src="https://script.google.com/macros/s/AKfycbxtJIYwvdTrYrfsk8c1oDiYy9VIy1HzoCVivudqAsVR4GP_bm6WUcwNbUry_mMhPAivEA/exec"
+    allow="camera; microphone; geolocation"
+    allowfullscreen>
+  </iframe>
+</body>
+</html>
