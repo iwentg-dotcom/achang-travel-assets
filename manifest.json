@@ -1,0 +1,23 @@
+{
+  "id": "./",
+  "name": "跟著阿昌去旅行",
+  "short_name": "阿昌去旅行",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f6efe2",
+  "theme_color": "#3b4d3b",
+  "icons": [
+    {
+      "src": "./achang-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./achang-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
